@@ -76,6 +76,7 @@ Infrastructure as Code (IaC) is the practice of managing and provisioning comput
 - [Awesome Terraform](https://github.com/awesomelistsio/awesome-terraform) – Curated Terraform resources.
 - [Pulumi Learn](https://www.pulumi.com/learn/) – Hands-on IaC with real code.
 - [DevOps with Terraform Course](https://www.udemy.com/course/learn-devops-infrastructure-automation-with-terraform/) – Udemy course on IaC and Terraform.
+- [Terraform Associate 004 study roadmap](https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html) – Free study guide mapping exam topics to HashiCorp documentation and hands-on practice.
 
 ## Templates & Boilerplates
 
