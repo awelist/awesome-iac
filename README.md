@@ -40,6 +40,7 @@ Infrastructure as Code (IaC) is the practice of managing and provisioning comput
 - [Google Cloud Deployment Manager](https://cloud.google.com/deployment-manager) – Native GCP infrastructure automation.
 - [Crossplane](https://crossplane.io/) – Kubernetes-native IaC and control plane.
 - [CDK (Cloud Development Kit)](https://cdk.dev/) – Define cloud infrastructure using programming languages.
+- [oxid](https://github.com/ops0-ai/oxid) – Terraform and OpenTofu engine with per-resource state in SQLite or PostgreSQL.
 
 ## Configuration Management
 
