@@ -1,41 +1,91 @@
-doc "Awesome Name" {
+doc "Awesome Infrastructure as Code" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of awesome tools, frameworks, practices, and resources for Infrastructure as Code (IaC).
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Infrastructure as Code (IaC) is the practice of managing and provisioning computing infrastructure through machine-readable configuration files, rather than manual processes.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "Getting Started" {
+    | - [Infrastructure as Code – ThoughtWorks](https://www.thoughtworks.com/radar/techniques/infrastructure-as-code) – Overview and strategic importance.
+    | - [Terraform Getting Started](https://developer.hashicorp.com/terraform/docs) – Official documentation from HashiCorp.
+    | - [Pulumi Introduction](https://www.pulumi.com/docs/get-started/) – Infrastructure as code in general-purpose languages.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "IaC Tools" {
+    | - [Terraform](https://www.terraform.io/) – Tool from HashiCorp for provisioning infrastructure.
+    | - [Pulumi](https://www.pulumi.com/) – Write infrastructure in Python, TypeScript, Go, .NET.
+    | - [AWS CloudFormation](https://aws.amazon.com/cloudformation/) – AWS-native IaC solution using YAML/JSON templates.
+    | - [Azure Resource Manager (ARM)](https://learn.microsoft.com/en-us/azure/azure-resource-manager/) – Native IaC for Microsoft Azure.
+    | - [Google Cloud Deployment Manager](https://cloud.google.com/deployment-manager) – Native GCP infrastructure automation.
+    | - [Crossplane](https://crossplane.io/) – Kubernetes-native IaC and control plane.
+    | - [CDK (Cloud Development Kit)](https://cdk.dev/) – Define cloud infrastructure using programming languages.
+  }
+
+  section "Configuration Management" {
+    | - [Ansible](https://www.ansible.com/) – Agentless configuration management and automation platform.
+    | - [Chef](https://www.chef.io/) – Infrastructure automation framework using Ruby.
+    | - [Puppet](https://puppet.com/) – Configuration management and automation for system administration.
+    | - [SaltStack](https://saltproject.io/) – Event-driven automation and configuration.
+  }
+
+  section "Policy as Code" {
+    | - [Open Policy Agent (OPA)](https://www.openpolicyagent.org/) – Unified tool for policy enforcement across the stack.
+    | - [HashiCorp Sentinel](https://www.hashicorp.com/sentinel) – Policy as code framework integrated into HashiCorp tools.
+    | - [Conftest](https://www.conftest.dev/) – Validate configuration files using OPA/Rego policies.
+    | - [Terralinter](https://github.com/accurics/terrascan) – Security and compliance scanner for Terraform.
+  }
+
+  section "Testing Tools" {
+    | - [Terratest](https://github.com/gruntwork-io/terratest) – Go-based integration testing framework for IaC.
+    | - [Kitchen-Terraform](https://github.com/newcontext-oss/kitchen-terraform) – Integration testing with Test Kitchen.
+    | - [Checkov](https://github.com/bridgecrewio/checkov) – Security-focused static analysis for Terraform, CloudFormation, etc.
+    | - [tflint](https://github.com/terraform-linters/tflint) – Linter for Terraform code.
+    | - [cfn-lint](https://github.com/aws-cloudformation/cfn-lint) – Linter for AWS CloudFormation templates.
+  }
+
+  section "CI/CD Integration" {
+    | - [Atlantis](https://www.runatlantis.io/) – Terraform pull request automation tool.
+    | - [Spacelift](https://spacelift.io/) – Collaborative IaC management platform.
+    | - [GitHub Actions for Terraform](https://github.com/hashicorp/setup-terraform) – Official GitHub action to integrate Terraform.
+    | - [CircleCI + Terraform](https://circleci.com/blog/automate-your-infrastructure-with-terraform-and-circleci/) – Guide for integrating Terraform in CircleCI.
+  }
+
+  section "Learning Resources" {
+    | - [IaC Book – Infrastructure as Code by Kief Morris](https://www.oreilly.com/library/view/infrastructure-as-code/9781491924358/) – One of the most popular IaC books.
+    | - [Awesome Terraform](https://github.com/awesomelistsio/awesome-terraform) – Curated Terraform resources.
+    | - [Pulumi Learn](https://www.pulumi.com/learn/) – Hands-on IaC with real code.
+    | - [DevOps with Terraform Course](https://www.udemy.com/course/learn-devops-infrastructure-automation-with-terraform/) – Udemy course on IaC and Terraform.
+    | - [Terraform Associate 004 study roadmap](https://www.terraformacademy.app/max/guides/terraform-associate-004-study-roadmap.html) – Free study guide mapping exam topics to HashiCorp documentation and hands-on practice.
+  }
+
+  section "Templates & Boilerplates" {
+    | - [Terraform Modules Registry](https://registry.terraform.io/) – Verified reusable modules for AWS, Azure, GCP, etc.
+    | - [Pulumi Templates](https://github.com/pulumi/examples) – Pulumi configuration examples and blueprints.
+    | - [CloudFormation Samples](https://github.com/awslabs/aws-cloudformation-templates) – Collection of sample CloudFormation templates.
+  }
+
+  section "Practices & Patterns" {
+    | - [Terraform Best Practices](https://github.com/antonbabenko/terraform-best-practices) – Project structure, naming, environments, etc.
+    | - [12-Factor IaC](https://blog.gruntwork.io/the-5-phases-of-iac-evolution-3477d2a1382f) – IaC evolution phases and best practices.
+    | - [IaC Design Patterns](https://learn.microsoft.com/en-us/azure/architecture/patterns/category/infrastructure) – Microsoft’s infrastructure design patterns.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Terraform](https://github.com/brandonhimpfen/awesome-terraform)**
+    | - **[Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops)**
+    | - **[Awesome Cloud Native](https://github.com/brandonhimpfen/awesome-cloud-native)**
+    | - **[Awesome Kubernetes](https://github.com/brandonhimpfen/awesome-kubernetes)**
   }
 
   section "Contribute" {
@@ -45,17 +95,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
